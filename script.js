@@ -13,7 +13,7 @@
         // Master Programmer Enhancements:
         frequency: 'every-load', // Options: 'every-load', 'once-per-session', 'once-per-day'
         debugMode: false,              // Set to true to force show on local development
-        officialDomain: 'https://pgwin828.asia/pgw828' 
+        officialDomain: 'https://pgwin828.asia/pgw828'
     };
 
     function shouldRun() {
